@@ -1,0 +1,82 @@
+[
+  {
+    "description": "Jetpack Compose is the modern toolkit for building Android UI, simplifying the development of apps that adapt to any display size.",
+    "id": 0,
+    "type": 1,
+    "tags": [
+      "Compose", "Kotlin"
+    ],
+    "title": "Jetpack Compose",
+    "uri": "app://compose"
+  },
+  {
+    "description": "Explore where real-world insights and immersive location experiences can take your business.",
+    "id": 0,
+    "type": 1,
+    "tags": [
+      "Java"
+    ],
+    "title": "Google Map",
+    "uri": "app://map"
+  },
+  {
+    "description": "A collection of libraries that help you design robust, testable, and maintainable apps. Start with classes for managing your UI component lifecycle and handling data persistence.",
+    "id": 0,
+    "type": 1,
+    "tags": [
+      "Java"
+    ],
+    "title": "Architecture Components",
+    "uri": "app://mapv2"
+  },
+  {
+    "description": "The WorkManager API makes it easy to schedule deferrable, asynchronous tasks that are expected to run even if the app exits or device restarts.",
+    "id": 0,
+    "type": 1,
+    "tags": [
+      "Kotlin"
+    ],
+    "title": "WorkManager",
+    "uri": "app://workmanager"
+  },
+  {
+    "description": "Slices are UI templates that can display rich, dynamic, and interactive content from your app from within the Google Search app and later in other places like the Google Assistant.",
+    "id": 0,
+    "type": 1,
+    "tags": [
+      "Kotlin"
+    ],
+    "title": "Slices",
+    "uri": "app://slices"
+  },
+  {
+    "description": "Feedback",
+    "id": 0,
+    "type": 2,
+    "tags": [
+      "Java"
+    ],
+    "title": "Feedback",
+    "uri": "app://feedback"
+  },
+  {
+    "description": "When you\u0027re altering the frequency of your background updates to reduce the effect of those updates on battery life, checking the current battery level and charging state is a good place to start.",
+    "id": 0,
+    "type": 1,
+    "tags": [
+      "Kotlin"
+    ],
+    "title": "Battery",
+    "uri": "app://battery"
+  },
+  {
+    "description": "The ViewModel class is designed to store and manage UI-related data in a lifecycle conscious way. The ViewModel class allows data to survive configuration changes such as screen rotations.",
+    "id": 0,
+    "type": 1,
+    "tags": [
+      "Java"
+    ],
+    "title": "View Model",
+    "uri": "app://null"
+  }
+]
